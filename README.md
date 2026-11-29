@@ -13,3 +13,8 @@
 
 Модели упрощены и переупакованы для телефона. Лицензия: http://creativecommons.org/licenses/by/4.0/
 Пульт СГУ и звуки: проект neon-surge (Hazard 7007). Шрифты: Onest, Saira (OFL).
+
+## Звук моторов (Freesound, CC0)
+- 4 цилиндра: «DynoJet Scion FR-S», dezoris — https://freesound.org/s/183654/ ; холостой: Nox_Sound — https://freesound.org/s/522225/
+- V8: «Dyno run-up Holden V8 supercharged», Ears68 — https://freesound.org/s/177184/
+- V12: «V12 Engine - Short Rev», Janosch-JR — https://freesound.org/s/484191/
